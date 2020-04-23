@@ -1,2 +1,2 @@
-###23April2020
-###### In escape from 
+### 23April2020
+###### In escape from Xibalbla the player will be forced to make choice about there path throughout the game. Typically it will only be between two choice and often they will re branch together so that this map is withing my scale to create. This map will be heavily influenced by Mayan and Aztec themes, as Xibalba is their version of hell. This reinforces the goal as it will be reminiscent of a explorer adventuring through Mesopotamian ruins and trying to find the safest way to the treasure.This map will be "slower" than your typical Quake map, since it will be more trap than enemy heavy. If the player attempts to just bull rush through they will have disastrous results. Besides the obvious paths there will often be hidden paths and area that will offer even better rewards. 
