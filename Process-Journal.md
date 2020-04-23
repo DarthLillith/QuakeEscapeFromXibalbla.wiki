@@ -3,4 +3,4 @@
 ### 23April2020
 ###### Here is my first iteration of a 2D Map. 
 ![GitHub Logo](https://github.com/DarthLillith/QuakeEscapeFromXibalbla/blob/master/Xibalba2DMap.jpg)
-![GitHub Logo](https://github.com/DarthLillith/QuakeEscapeFromXibalbla/blob/master/Xibalba.pdf)
+!IllustratedDrawing](https://github.com/DarthLillith/QuakeEscapeFromXibalbla/blob/master/Xibalba.pdf)
